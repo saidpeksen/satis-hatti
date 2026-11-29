@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "line": "satis",
-  "updated_at": "2026-11-28T08:45:00Z",
+  "updated_at": "2026-11-29T08:44:00Z",
   "name": "The Picked Few",
-  "note": "V12 ve V13 onaya sunuldu; V14 ve V15 kurguda. V08 ve V09 28.11'de YouTube Shorts'ta yayınlandı; Instagram ve TikTok'ta yayın yok, TikTok robot doğrulaması ChatGPT taramasını yine durduruyor.",
+  "note": "V14 ve V15 onaya sunuldu; 15 videonun hepsi kurgulandı. V10–V13 kanal yüklemelerinde ChatGPT'ye dosya devri \"yalnız yerel ofisten\" yanıtıyla reddediliyor ve TikTok robot doğrulaması 29.11'de yine çıktı.",
   "runs": {
-    "claude": "2026-11-28T08:45:00Z",
-    "chatgpt": "2026-11-28T08:04:00Z"
+    "claude": "2026-11-29T08:44:00Z",
+    "chatgpt": "2026-11-29T07:58:00Z"
   },
   "phase": {
     "no": 1,
@@ -16,18 +16,25 @@
   },
   "tasks": [
     {
+      "id": "tiktok-dogrulama-3",
+      "title": "19.00 · ChatGPT tarayıcısında TikTok @thepickedfew kaydırmalı robot doğrulamasını yeniden tamamla (29.11'de yine çıktı)",
+      "done": false,
+      "due": "2026-11-29",
+      "done_at": null
+    },
+    {
       "id": "kapsam-onayi",
       "title": "19.00 · ChatGPT dosya devri için kapsam onayı istiyor (YouTube V10–V11, Instagram V08–V11); uygun görürsen ChatGPT'ye bildir",
-      "done": false,
+      "done": true,
       "due": "2026-11-28",
-      "done_at": null
+      "done_at": "2026-11-28T22:59:00Z"
     },
     {
       "id": "tiktok-dogrulama-2",
       "title": "19.00 · ChatGPT tarayıcısında TikTok @thepickedfew kaydırmalı robot doğrulamasını yeniden tamamla (28.11'de yine çıktı)",
-      "done": false,
+      "done": true,
       "due": "2026-11-28",
-      "done_at": null
+      "done_at": "2026-11-28T17:30:00Z"
     },
     {
       "id": "tiktok-dogrulama",
@@ -368,7 +375,11 @@
       "kind": "video",
       "title": "What do you get someone who has everything?",
       "summary": "Hediye fikri. Elden ele uzatılan kutu; taştan sahildeki çiftin fotoğrafı yansır, baskıda da görünür (canlandırma).",
-      "stage": "kurgu"
+      "stage": "onay",
+      "file": true,
+      "bytes": 4455737,
+      "sha256": "fca0fc92e0d523b8c3e7b3cd3a755a4a149a76497934ec8c8ef79c740130e5bd",
+      "ready_at": "2026-11-29T08:44:00Z"
     },
     {
       "no": 18,
@@ -376,22 +387,26 @@
       "kind": "video",
       "title": "Guess who's hiding inside this tiny stone",
       "summary": "Evcil hayvan fotoğrafı. Tahmin oyunu; taştan köpek yavrusu fotoğrafı yansır, baskıda da görünür (canlandırma).",
-      "stage": "kurgu"
+      "stage": "onay",
+      "file": true,
+      "bytes": 4484544,
+      "sha256": "a9d47e9cffdf63bfc0deaa6ccc69e7d0b67b2e4bb4f4563f3da263d26ea42a11",
+      "ready_at": "2026-11-29T08:44:00Z"
     }
   ],
   "publish_open": true,
   "metrics": [
     {
       "key": "izlenme",
-      "label": "Toplam izlenme (YouTube; TikTok bilinmiyor)",
-      "value": 1555,
-      "as_of": "2026-11-27T17:34:00Z"
+      "label": "Toplam izlenme (YouTube; IG ve TikTok'ta yayın yok)",
+      "value": 2175,
+      "as_of": "2026-11-28T17:30:00Z"
     },
     {
       "key": "takipci",
-      "label": "Toplam takipçi (YouTube+Instagram; TikTok bilinmiyor)",
+      "label": "Toplam takipçi (YouTube+Instagram+TikTok)",
       "value": 3,
-      "as_of": "2026-11-27T17:34:00Z"
+      "as_of": "2026-11-28T17:30:00Z"
     }
   ]
 }
