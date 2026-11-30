@@ -1,0 +1,13 @@
+{
+  "record": {
+    "no": 10,
+    "slug": "03-giyilebilir-sandalye",
+    "kind": "urun",
+    "title": "Giyilebilir taşınabilir sandalye (aday)",
+    "summary": "Said'in önerdiği aday. 11 Aralık karar kapısına kadar beklemede; takı testi zayıf çıkarsa ayrı markayla yeniden değerlendirilir. Senden beklenen iş yok.",
+    "stage": "beklemede",
+    "next": "claude"
+  },
+  "archived_at": "2026-11-30T21:08:34Z",
+  "reason": "Aktif satış kuyruğundan kullanıcı talebiyle çıkarıldı; kayıt korundu."
+}
