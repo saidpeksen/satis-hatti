@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "line": "satis",
-  "updated_at": "2026-11-30T21:08:34Z",
+  "updated_at": "2026-12-01T08:50:00Z",
   "name": "The Picked Few",
-  "note": "Bu listedeki kart numarası, video dosyasının V numarası değildir. Kanal teyidi tek tek video kartlarında gösterilir; bağlantısı ve teyidi bulunmayan kanal, bu özetle yayında sayılmaz.",
+  "note": "V06 ve V07 1 Aralık sabahı YouTube Shorts'ta, V08 Instagram ve TikTok'ta da yayınlandı (ChatGPT kayıtları); 15 videonun hepsi kurgulu, yeni paket yok. Kart numarası video V numarasından farklıdır; bağlantısı ve teyidi olmayan kanal yayında sayılmaz.",
   "runs": {
-    "claude": "2026-11-30T08:45:00Z",
-    "chatgpt": "2026-11-30T08:03:00Z"
+    "claude": "2026-12-01T08:50:00Z",
+    "chatgpt": "2026-12-01T08:00:00Z"
   },
   "phase": {
     "no": 1,
@@ -265,31 +265,35 @@
       "slug": "06-nasil-calisiyor",
       "kind": "video",
       "title": "How a photo ends up inside a tiny stone",
-      "summary": "Nasıl çalışıyor. Üç adımda fotoğraf seçimi, taş ve ışık (canlandırma).",
-      "stage": "onay",
+      "summary": "Nasıl çalışıyor. Üç adımda fotoğraf seçimi, taş ve ışık (canlandırma). YouTube Shorts'ta yayında.",
+      "stage": "yayinda",
       "file": true,
       "bytes": 3602166,
       "sha256": "a8b3897e09d6aad904ca1a4e9f559af0ceed5f26adbf7cf63c1afa35e3602142",
-      "ready_at": "2026-11-25T08:46:30Z"
+      "ready_at": "2026-11-25T08:46:30Z",
+      "published_at": "2026-12-01T05:37:00Z",
+      "public_url": "https://youtube.com/shorts/zT9IBPXTn70"
     },
     {
       "no": 9,
       "slug": "07-isik-tutunca",
       "kind": "video",
       "title": "It looks like a plain stone until the light hits",
-      "summary": "Fotoğrafın taştan çıktığı an. Sıradan görünen taşa ışık tutulur (canlandırma).",
-      "stage": "onay",
+      "summary": "Fotoğrafın taştan çıktığı an. Sıradan görünen taşa ışık tutulur (canlandırma). YouTube Shorts'ta yayında.",
+      "stage": "yayinda",
       "file": true,
       "bytes": 3982510,
       "sha256": "e4b799d810e0b45e43a9443653dd476102112d6741462d79b80a16bfe71fed87",
-      "ready_at": "2026-11-25T08:46:30Z"
+      "ready_at": "2026-11-25T08:46:30Z",
+      "published_at": "2026-12-01T05:37:00Z",
+      "public_url": "https://youtube.com/shorts/INgFENH4GKE"
     },
     {
       "no": 11,
       "slug": "08-hediye-kutusu",
       "kind": "video",
       "title": "Not just another bracelet in a box",
-      "summary": "Hediye fikri. Kutudan çıkan bileklik; taştan sahildeki çiftin fotoğrafı yansır (canlandırma). YouTube Shorts'ta yayında.",
+      "summary": "Hediye fikri. Kutudan çıkan bileklik; taştan sahildeki çiftin fotoğrafı yansır (canlandırma). YouTube Shorts, Instagram ve TikTok'ta yayında.",
       "stage": "yayinda",
       "file": true,
       "bytes": 5357984,
@@ -401,20 +405,20 @@
   "metrics": [
     {
       "key": "izlenme",
-      "label": "Toplam izlenme (YouTube; V11, IG ve TikTok hariç)",
-      "value": 2458,
-      "as_of": "2026-11-29T17:30:00Z"
+      "label": "Toplam izlenme (YouTube ve Instagram; TikTok bilinmiyor)",
+      "value": 3672,
+      "as_of": "2026-11-30T17:33:00Z"
     },
     {
       "key": "takipci",
-      "label": "Toplam takipçi (YouTube+Instagram+TikTok)",
+      "label": "Toplam takipçi (YouTube+Instagram; TikTok bilinmiyor)",
       "value": 3,
-      "as_of": "2026-11-29T17:30:00Z"
+      "as_of": "2026-11-30T17:33:00Z"
     }
   ],
   "last_run": {
-    "at": "2026-11-30T08:45:00Z",
+    "at": "2026-12-01T08:50:00Z",
     "status": "completed",
-    "reason": "Yayın kayıtları ve ölçüm işlendi; araştırma yapıldı."
+    "reason": "Yayın kayıtları (V06, V07, V08 IG/TikTok) ve 30.11 ölçümü işlendi; araştırma yapıldı."
   }
 }
