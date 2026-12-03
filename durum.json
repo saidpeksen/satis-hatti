@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "line": "satis",
-  "updated_at": "2026-12-02T08:45:00Z",
+  "updated_at": "2026-12-03T08:43:00Z",
   "name": "The Picked Few",
-  "note": "Yeni yayın ya da paket yok; 15 videonun hepsi kurgulu ve yayın kaydı olan videolar kartlarında. Instagram hesabının yeniden kullanılabildiği bildirildi; TikTok sayaçları robot doğrulaması nedeniyle okunamıyor.",
+  "note": "Yeni yayın ya da paket yok; 15 videonun hepsi kurgulu ve yayın kaydı olan videolar kartlarında. 2 Aralık akşamı Instagram ve TikTok sayaçları tarayıcı erişim engeli nedeniyle okunamadı, 3 Aralık sabahı bu ekranlara yeniden erişildi.",
   "runs": {
-    "claude": "2026-12-02T08:45:00Z",
-    "chatgpt": "2026-12-02T07:59:00Z"
+    "claude": "2026-12-03T08:43:00Z",
+    "chatgpt": "2026-12-03T08:11:00Z"
   },
   "phase": {
     "no": 1,
@@ -417,8 +417,8 @@
     }
   ],
   "last_run": {
-    "at": "2026-12-02T08:45:00Z",
+    "at": "2026-12-03T08:43:00Z",
     "status": "completed",
-    "reason": "1 Aralık akşam ölçümü işlendi, talimat sürümü v2.1.3 uygulandı, araştırma yapıldı; yeni yayın yok."
+    "reason": "Yeni yayın, görev ya da mesaj yok; YouTube ölçümü okundu (Instagram bilinmediği için toplam güncellenmedi), araştırma yapıldı."
   }
 }
