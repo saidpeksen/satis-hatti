@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "line": "satis",
-  "updated_at": "2026-12-07T07:53:00Z",
+  "updated_at": "2026-12-07T08:43:00Z",
   "name": "The Picked Few",
-  "note": "Yeni yayın ya da paket yok; 15 videonun hepsi kurgulu ve yayın kaydı olan videolar kartlarında. 6 Aralık sabah taramasında TikTok profili robot doğrulaması istedi; mesaj ve yorumlar okundu, profil geri okuması tamamlanamadı.",
+  "note": "Yeni yayın ya da paket yok; 15 videonun hepsi kurgulu ve yayın kaydı olan videolar kartlarında. 6 Aralık akşam ölçümü işlendi (TikTok robot doğrulaması nedeniyle okunamadı); U01 numune okuması hesap girişi gerektirdiği için tamamlanamadı.",
   "runs": {
-    "claude": "2026-12-06T08:46:00Z",
-    "chatgpt": "2026-12-06T07:58:00Z"
+    "claude": "2026-12-07T08:43:00Z",
+    "chatgpt": "2026-12-07T08:06:00Z"
   },
   "phase": {
     "no": 1,
@@ -100,53 +100,11 @@
       "done_at": "2026-11-23T11:40:00Z"
     },
     {
-      "id": "video-01-onay",
-      "title": "01 numaralı videoyu izle; beğendiysen sohbete \"01 onay\" yaz",
-      "done": true,
-      "due": null,
-      "done_at": "2026-11-23T08:20:00Z"
-    },
-    {
-      "id": "gorsel-onayi",
-      "title": "Ürün görsellerinin görünüşünü onayla; sahne seti talimatını ChatGPT'ye ver",
-      "done": true,
-      "due": null,
-      "done_at": "2026-11-23T08:10:00Z"
-    },
-    {
-      "id": "alan-adi-guvenlik",
-      "title": "Alan adı hesabında iki adımlı doğrulamayı aç ve yenileme hatırlatıcısı kur",
-      "done": true,
-      "due": null,
-      "done_at": "2026-11-23T08:00:00Z"
-    },
-    {
-      "id": "urun-gorseli",
-      "title": "Ürün görseli talimatını ChatGPT'ye ver; gelen görselleri Claude'a gönder",
-      "done": true,
-      "due": null,
-      "done_at": "2026-11-23T07:40:00Z"
-    },
-    {
-      "id": "chatgpt-gorevi",
-      "title": "ChatGPT'ye \"Satış hattı taraması\" görev metnini ver (güncel sürüm; her gün 11.00 ve 20.30)",
-      "done": true,
-      "due": null,
-      "done_at": "2026-11-23T07:40:00Z"
-    },
-    {
       "id": "destek-adresi",
       "title": "Destek e-posta yönlendirmesini kur",
       "done": true,
       "due": null,
       "done_at": "2026-11-27T07:56:00Z"
-    },
-    {
-      "id": "gorev-onayi",
-      "title": "Hattın günlük görev metinlerini oku ve onayla",
-      "done": true,
-      "due": null,
-      "done_at": "2026-11-22T14:21:00Z"
     },
     {
       "id": "durum-kaynagi",
@@ -413,19 +371,19 @@
     {
       "key": "izlenme",
       "label": "Toplam izlenme (YouTube+Instagram; TikTok 0, doğrulanmadı)",
-      "value": 4483,
-      "as_of": "2026-12-05T17:37:00Z"
+      "value": 4484,
+      "as_of": "2026-12-06T17:30:00Z"
     },
     {
       "key": "takipci",
       "label": "Toplam takipçi (YouTube 3, Instagram 0, TikTok 0)",
       "value": 3,
-      "as_of": "2026-12-05T17:37:00Z"
+      "as_of": "2026-12-06T17:30:00Z"
     }
   ],
   "last_run": {
-    "at": "2026-12-06T08:46:00Z",
+    "at": "2026-12-07T08:43:00Z",
     "status": "completed",
-    "reason": "Yeni yayın, görev ya da mesaj yok; 5 Aralık akşam ölçümü işlendi, araştırma yapıldı."
+    "reason": "Yeni yayın, görev ya da mesaj yok; 6 Aralık akşam ölçümü işlendi, araştırma yapıldı."
   }
 }
