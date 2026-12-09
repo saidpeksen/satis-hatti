@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "line": "satis",
-  "updated_at": "2026-12-08T08:42:00Z",
+  "updated_at": "2026-12-09T08:48:00Z",
   "name": "The Picked Few",
-  "note": "Yeni yayın ya da paket yok; 15 videonun hepsi kurgulu ve yayın kaydı olan videolar kartlarında. 7 ve 8 Aralık taramalarında Instagram, TikTok, YouTube Studio ve Satış köprüsü erişim hatası verdi (HTTP 429); ölçüm ve kanal kontrolü okunamadı.",
+  "note": "Yeni yayın ya da paket yok; 15 videonun hepsi kurgulu ve yayın kaydı olan videolar kartlarında. YouTube Studio erişim hatası sürüyor (8.12 akşam ölçümünde yalnız Instagram ve TikTok okundu); 9.12 sabah taramasında Satış köprüsü yüklenmedi ve TikTok profilinde robot doğrulaması çıktı.",
   "runs": {
-    "claude": "2026-12-08T08:42:00Z",
-    "chatgpt": "2026-12-08T08:00:00Z"
+    "claude": "2026-12-09T08:48:00Z",
+    "chatgpt": "2026-12-09T08:05:00Z"
   },
   "phase": {
     "no": 1,
@@ -361,8 +361,8 @@
     }
   ],
   "last_run": {
-    "at": "2026-12-08T08:42:00Z",
+    "at": "2026-12-09T08:48:00Z",
     "status": "completed",
-    "reason": "Yeni yayın, görev ya da mesaj yok; 7.12 akşam ölçümü okunamadığı için işlenmedi, Etsy kuralları araştırıldı."
+    "reason": "Yeni yayın, görev ya da mesaj yok; YouTube okunamadığı için toplam ölçüm işlenmedi; Etsy yolu için ücret ve birim ekonomi araştırıldı."
   }
 }
