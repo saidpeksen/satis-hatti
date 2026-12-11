@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "line": "satis",
-  "updated_at": "2026-12-10T08:55:00Z",
+  "updated_at": "2026-12-11T08:45:00Z",
   "name": "The Picked Few",
-  "note": "Karar Kapısı 1 (11 Aralık) özeti hazır: ölçülen kayıt 1, eşik kuralına göre kırmızı; karar kartı 11.12 19.00 penceresinde. 9.12 akşamı TikTok hesabında yeni oturum bildirimi geldi (kontrol kartı açıldı); yeni video ya da yayın yok.",
+  "note": "Karar Kapısı 1 bugün: ölçülen kayıt 1, eşik kuralına göre kırmızı; karar kartı 11.12 19.00 penceresinde. Yeni video, yayın ya da mesaj yok; 10.12 akşam ölçümü işlendi.",
   "runs": {
-    "claude": "2026-12-10T08:55:00Z",
-    "chatgpt": "2026-12-10T08:01:00Z"
+    "claude": "2026-12-11T08:45:00Z",
+    "chatgpt": "2026-12-11T07:57:00Z"
   },
   "phase": {
     "no": 1,
@@ -63,20 +63,6 @@
       "done": true,
       "due": "2026-11-27",
       "done_at": "2026-11-27T17:34:00Z"
-    },
-    {
-      "id": "gorev-istek-kurali",
-      "title": "19.00 · Satış sohbetinde onayla: ChatGPT taramasında oturum isteyen istek yalnız o adımda dursun, kanallar ve köprü okunmaya devam etsin",
-      "done": true,
-      "due": "2026-11-26",
-      "done_at": "2026-11-27T07:56:00Z"
-    },
-    {
-      "id": "destek-adresi",
-      "title": "Destek e-posta yönlendirmesini kur",
-      "done": true,
-      "due": null,
-      "done_at": "2026-11-27T07:56:00Z"
     },
     {
       "id": "durum-kaynagi",
@@ -343,19 +329,19 @@
     {
       "key": "izlenme",
       "label": "Toplam izlenme (YouTube+Instagram; TikTok 0, doğrulanmadı)",
-      "value": 4484,
-      "as_of": "2026-12-06T17:30:00Z"
+      "value": 4489,
+      "as_of": "2026-12-10T17:36:00Z"
     },
     {
       "key": "takipci",
       "label": "Toplam takipçi (YouTube 3, Instagram 0, TikTok 0)",
       "value": 3,
-      "as_of": "2026-12-06T17:30:00Z"
+      "as_of": "2026-12-10T17:36:00Z"
     }
   ],
   "last_run": {
-    "at": "2026-12-10T08:55:00Z",
+    "at": "2026-12-11T08:45:00Z",
     "status": "completed",
-    "reason": "DT-26: karar kapısı özeti ve birim ekonomi DEFTER'de, karar kartı açıldı; TikTok oturum uyarısı kartı; 9.12 akşam ölçümü okunamadığı için işlenmedi."
+    "reason": "10.12 20.36 ölçümü işlendi; yeni mesaj, yayın ya da görev satırı yok; video hattı tamam (15 iş); kapı kararı Said'de."
   }
 }
