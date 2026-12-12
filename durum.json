@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "line": "satis",
-  "updated_at": "2026-12-11T08:45:00Z",
+  "updated_at": "2026-12-12T08:43:00Z",
   "name": "The Picked Few",
-  "note": "Karar Kapısı 1 bugün: ölçülen kayıt 1, eşik kuralına göre kırmızı; karar kartı 11.12 19.00 penceresinde. Yeni video, yayın ya da mesaj yok; 10.12 akşam ölçümü işlendi.",
+  "note": "Karar Kapısı 1 tarihi geçti: ölçülen kayıt 1, eşik kuralına göre kırmızı; kapı kararı Said'de. Yeni video, yayın ya da mesaj yok; 11.12 akşam ölçümü ve TikTok oturum görevi işlendi.",
   "runs": {
-    "claude": "2026-12-11T08:45:00Z",
-    "chatgpt": "2026-12-11T07:57:00Z"
+    "claude": "2026-12-12T08:43:00Z",
+    "chatgpt": "2026-12-12T08:06:00Z"
   },
   "phase": {
     "no": 1,
@@ -18,9 +18,9 @@
     {
       "id": "tiktok-oturum-kontrol",
       "title": "19.00 · TikTok @thepickedfew: Ayarlar → Güvenlik'te 9.12 20.32 İstanbul Chrome oturumuna bak; tanımıyorsan kapat, şifreyi değiştir",
-      "done": false,
+      "done": true,
       "due": "2026-12-10",
-      "done_at": null
+      "done_at": "2026-12-12T08:05:00Z"
     },
     {
       "id": "karar-kapisi-1",
@@ -56,13 +56,6 @@
       "done": true,
       "due": "2026-11-28",
       "done_at": "2026-11-28T17:30:00Z"
-    },
-    {
-      "id": "tiktok-dogrulama",
-      "title": "19.00 · ChatGPT'nin tarayıcısında TikTok @thepickedfew robot doğrulamasını tamamla (yükleme ve kontrol burada duruyor)",
-      "done": true,
-      "due": "2026-11-27",
-      "done_at": "2026-11-27T17:34:00Z"
     },
     {
       "id": "durum-kaynagi",
@@ -329,19 +322,19 @@
     {
       "key": "izlenme",
       "label": "Toplam izlenme (YouTube+Instagram; TikTok 0, doğrulanmadı)",
-      "value": 4489,
-      "as_of": "2026-12-10T17:36:00Z"
+      "value": 4491,
+      "as_of": "2026-12-11T17:31:00Z"
     },
     {
       "key": "takipci",
       "label": "Toplam takipçi (YouTube 3, Instagram 0, TikTok 0)",
       "value": 3,
-      "as_of": "2026-12-10T17:36:00Z"
+      "as_of": "2026-12-11T17:31:00Z"
     }
   ],
   "last_run": {
-    "at": "2026-12-11T08:45:00Z",
+    "at": "2026-12-12T08:43:00Z",
     "status": "completed",
-    "reason": "10.12 20.36 ölçümü işlendi; yeni mesaj, yayın ya da görev satırı yok; video hattı tamam (15 iş); kapı kararı Said'de."
+    "reason": "11.12 20.31 ölçümü ve tiktok-oturum-kontrol görevi işlendi; yeni mesaj ya da yayın yok; video hattı tamam (15 iş); kapı kararı Said'de."
   }
 }
