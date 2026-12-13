@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "line": "satis",
-  "updated_at": "2026-12-12T08:43:00Z",
+  "updated_at": "2026-12-13T08:45:00Z",
   "name": "The Picked Few",
-  "note": "Karar Kapısı 1 tarihi geçti: ölçülen kayıt 1, eşik kuralına göre kırmızı; kapı kararı Said'de. Yeni video, yayın ya da mesaj yok; 11.12 akşam ölçümü ve TikTok oturum görevi işlendi.",
+  "note": "Karar Kapısı 1 tarihi geçti: ölçülen kayıt 1, eşik kuralına göre kırmızı; kapı kararı Said'de. Yeni video, yayın ya da mesaj yok; 12.12 akşam ölçümü işlendi.",
   "runs": {
-    "claude": "2026-12-12T08:43:00Z",
-    "chatgpt": "2026-12-12T08:06:00Z"
+    "claude": "2026-12-13T08:45:00Z",
+    "chatgpt": "2026-12-13T08:05:00Z"
   },
   "phase": {
     "no": 1,
@@ -42,20 +42,6 @@
       "done": true,
       "due": "2026-11-29",
       "done_at": "2026-11-29T17:30:00Z"
-    },
-    {
-      "id": "kapsam-onayi",
-      "title": "19.00 · ChatGPT dosya devri için kapsam onayı istiyor (YouTube V10–V11, Instagram V08–V11); uygun görürsen ChatGPT'ye bildir",
-      "done": true,
-      "due": "2026-11-28",
-      "done_at": "2026-11-28T22:59:00Z"
-    },
-    {
-      "id": "tiktok-dogrulama-2",
-      "title": "19.00 · ChatGPT tarayıcısında TikTok @thepickedfew kaydırmalı robot doğrulamasını yeniden tamamla (28.11'de yine çıktı)",
-      "done": true,
-      "due": "2026-11-28",
-      "done_at": "2026-11-28T17:30:00Z"
     },
     {
       "id": "durum-kaynagi",
@@ -322,19 +308,19 @@
     {
       "key": "izlenme",
       "label": "Toplam izlenme (YouTube+Instagram; TikTok 0, doğrulanmadı)",
-      "value": 4491,
-      "as_of": "2026-12-11T17:31:00Z"
+      "value": 4492,
+      "as_of": "2026-12-12T17:34:00Z"
     },
     {
       "key": "takipci",
       "label": "Toplam takipçi (YouTube 3, Instagram 0, TikTok 0)",
       "value": 3,
-      "as_of": "2026-12-11T17:31:00Z"
+      "as_of": "2026-12-12T17:34:00Z"
     }
   ],
   "last_run": {
-    "at": "2026-12-12T08:43:00Z",
+    "at": "2026-12-13T08:45:00Z",
     "status": "completed",
-    "reason": "11.12 20.31 ölçümü ve tiktok-oturum-kontrol görevi işlendi; yeni mesaj ya da yayın yok; video hattı tamam (15 iş); kapı kararı Said'de."
+    "reason": "12.12 20.34 ölçümü işlendi; yeni mesaj, yayın ya da görev yok; video hattı tamam (15 iş); kapı kararı Said'de."
   }
 }
