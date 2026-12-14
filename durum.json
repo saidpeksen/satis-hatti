@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "line": "satis",
-  "updated_at": "2026-12-13T08:45:00Z",
+  "updated_at": "2026-12-14T08:45:00Z",
   "name": "The Picked Few",
-  "note": "Karar Kapısı 1 tarihi geçti: ölçülen kayıt 1, eşik kuralına göre kırmızı; kapı kararı Said'de. Yeni video, yayın ya da mesaj yok; 12.12 akşam ölçümü işlendi.",
+  "note": "Karar Kapısı 1 tarihi geçti: ölçülen kayıt 1, eşik kuralına göre kırmızı; kapı kararı Said'de. Yeni video, yayın ya da mesaj yok; 13.12 akşam ölçümü işlendi (değişiklik yok).",
   "runs": {
-    "claude": "2026-12-13T08:45:00Z",
-    "chatgpt": "2026-12-13T08:05:00Z"
+    "claude": "2026-12-14T08:45:00Z",
+    "chatgpt": "2026-12-14T08:02:00Z"
   },
   "phase": {
     "no": 1,
@@ -35,13 +35,6 @@
       "done": false,
       "due": "2026-12-08",
       "done_at": null
-    },
-    {
-      "id": "tiktok-dogrulama-3",
-      "title": "19.00 · ChatGPT tarayıcısında TikTok @thepickedfew kaydırmalı robot doğrulamasını yeniden tamamla (29.11'de yine çıktı)",
-      "done": true,
-      "due": "2026-11-29",
-      "done_at": "2026-11-29T17:30:00Z"
     },
     {
       "id": "durum-kaynagi",
@@ -309,13 +302,13 @@
       "key": "izlenme",
       "label": "Toplam izlenme (YouTube+Instagram; TikTok 0, doğrulanmadı)",
       "value": 4492,
-      "as_of": "2026-12-12T17:34:00Z"
+      "as_of": "2026-12-13T17:30:00Z"
     },
     {
       "key": "takipci",
       "label": "Toplam takipçi (YouTube 3, Instagram 0, TikTok 0)",
       "value": 3,
-      "as_of": "2026-12-12T17:34:00Z"
+      "as_of": "2026-12-13T17:30:00Z"
     }
   ],
   "last_run": {
