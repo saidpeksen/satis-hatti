@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "line": "satis",
-  "updated_at": "2026-12-15T08:42:00Z",
+  "updated_at": "2026-12-16T08:41:00Z",
   "name": "The Picked Few",
-  "note": "Talep testi 14.12'de durduruldu, U01 numune denemesi iptal edildi (sipariş verilmedi); ilgili iki kart kapandı. Yeni video ya da yayın yok; 14.12 akşam ölçümü işlendi (değişiklik yok).",
+  "note": "Talep testi 14.12'de durduruldu; yeni video ya da yayın yok. 15.12 akşam ölçümü işlendi (YouTube ve Instagram değişmedi; TikTok okunamadı).",
   "runs": {
-    "claude": "2026-12-15T08:42:00Z",
-    "chatgpt": "2026-12-15T08:06:00Z"
+    "claude": "2026-12-16T08:41:00Z",
+    "chatgpt": "2026-12-16T08:02:00Z"
   },
   "phase": {
     "no": 1,
@@ -295,18 +295,18 @@
       "key": "izlenme",
       "label": "Toplam izlenme (YouTube+Instagram; TikTok 0, doğrulanmadı)",
       "value": 4492,
-      "as_of": "2026-12-14T17:32:00Z"
+      "as_of": "2026-12-15T17:31:00Z"
     },
     {
       "key": "takipci",
-      "label": "Toplam takipçi (YouTube 3, Instagram 0, TikTok 0)",
+      "label": "Toplam takipçi (YouTube 3, Instagram 0; TikTok okunamadı)",
       "value": 3,
-      "as_of": "2026-12-14T17:32:00Z"
+      "as_of": "2026-12-15T17:31:00Z"
     }
   ],
   "last_run": {
-    "at": "2026-12-15T08:42:00Z",
+    "at": "2026-12-16T08:41:00Z",
     "status": "completed",
-    "reason": "Kapı kararı ve numune iptali panele işlendi (DT-28); 14.12 20.32 ölçümü işlendi; yeni mesaj ya da yayın yok."
+    "reason": "15.12 20.31 ölçümü işlendi; yeni mesaj, yayın ya da görev yok."
   }
 }
