@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "line": "satis",
-  "updated_at": "2026-12-18T08:45:00Z",
+  "updated_at": "2026-12-19T08:45:00Z",
   "name": "The Picked Few",
-  "note": "Talep testi 14.12'de durduruldu; yeni video ya da yayın yok. 17.12 akşam ölçümü işlendi (YouTube ve Instagram değişmedi, TikTok okunamadı).",
+  "note": "Talep testi 14.12'de durduruldu; yeni video ya da yayın yok. 18.12 akşam ölçümü işlendi (toplam izlenme ve takipçi değişmedi; TikTok sayaçları 0).",
   "runs": {
-    "claude": "2026-12-18T08:45:00Z",
-    "chatgpt": "2026-12-18T07:58:00Z"
+    "claude": "2026-12-19T08:45:00Z",
+    "chatgpt": "2026-12-19T08:03:00Z"
   },
   "phase": {
     "no": 1,
@@ -293,20 +293,20 @@
   "metrics": [
     {
       "key": "izlenme",
-      "label": "Toplam izlenme (YouTube+Instagram; TikTok bilinmiyor)",
+      "label": "Toplam izlenme (YouTube 3822 + Instagram 671; TikTok 0)",
       "value": 4493,
-      "as_of": "2026-12-17T17:31:00Z"
+      "as_of": "2026-12-18T17:36:00Z"
     },
     {
       "key": "takipci",
-      "label": "Toplam takipçi (YouTube 3, Instagram 0, TikTok bilinmiyor)",
+      "label": "Toplam takipçi (YouTube 3, Instagram 0, TikTok 0)",
       "value": 3,
-      "as_of": "2026-12-17T17:31:00Z"
+      "as_of": "2026-12-18T17:36:00Z"
     }
   ],
   "last_run": {
-    "at": "2026-12-18T08:45:00Z",
+    "at": "2026-12-19T08:45:00Z",
     "status": "completed",
-    "reason": "17.12 20.31 ölçümü işlendi; yeni mesaj, yayın ya da görev yok."
+    "reason": "18.12 20.36 ölçümü işlendi; yeni mesaj, yayın ya da görev yok."
   }
 }
