@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "line": "satis",
-  "updated_at": "2026-12-26T08:27:21Z",
+  "updated_at": "2026-12-26T08:42:28Z",
   "name": "The Picked Few",
-  "note": "Projeksiyon bileklik ve kolye 26.12'de kalıcı olarak kapatıldı. Önceki talep testi ve numune iptali korunuyor; yeni video veya yayın yok. Geçmiş ölçümler arşivde.",
+  "note": "Projeksiyon bileklik (U01) ve kolye (U02) 26.12'de kapatıldı; yeni video ya da yayın yok, geçmiş kayıtlar arşivde. 25.12 akşam ölçümü işlendi (toplam izlenme 4494, takipçi 3; değişiklik yok).",
   "runs": {
-    "claude": "2026-12-25T08:42:00Z",
-    "chatgpt": "2026-12-25T08:07:00Z"
+    "claude": "2026-12-26T08:42:28Z",
+    "chatgpt": "2026-12-26T07:57:00Z"
   },
   "phase": {
     "no": 1,
@@ -15,13 +15,6 @@
     "gate_date": "2026-12-11"
   },
   "tasks": [
-    {
-      "id": "tiktok-oturum-kontrol",
-      "title": "19.00 · TikTok @thepickedfew: Ayarlar → Güvenlik'te 9.12 20.32 İstanbul Chrome oturumuna bak; tanımıyorsan kapat, şifreyi değiştir",
-      "done": true,
-      "due": "2026-12-10",
-      "done_at": "2026-12-12T08:05:00Z"
-    },
     {
       "id": "karar-kapisi-1",
       "title": "19.00 · 11.12 Karar Kapısı 1: kayıt 1, kural kırmızı (dur). Özeti oku; dur / Etsy yolu sürsün / kural değişsin kararını sohbette ver",
@@ -277,18 +270,18 @@
       "key": "izlenme",
       "label": "Toplam izlenme (YouTube 3823 + Instagram 671; TikTok 0)",
       "value": 4494,
-      "as_of": "2026-12-24T17:29:00Z"
+      "as_of": "2026-12-25T17:28:00Z"
     },
     {
       "key": "takipci",
       "label": "Toplam takipçi (YouTube 3, Instagram 0, TikTok 0)",
       "value": 3,
-      "as_of": "2026-12-24T17:29:00Z"
+      "as_of": "2026-12-25T17:28:00Z"
     }
   ],
   "last_run": {
-    "at": "2026-12-25T08:42:00Z",
+    "at": "2026-12-26T08:42:28Z",
     "status": "completed",
-    "reason": "24.12 20.29 ölçümü işlendi; yeni mesaj, yayın ya da görev yok."
+    "reason": "25.12 20.28 ölçümü işlendi; yeni mesaj, yayın ya da görev yok."
   }
 }
