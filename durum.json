@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "line": "satis",
-  "updated_at": "2026-12-25T08:42:00Z",
+  "updated_at": "2026-12-26T08:27:21Z",
   "name": "The Picked Few",
-  "note": "Talep testi 14.12'de durduruldu; yeni video ya da yayın yok. 24.12 akşam ölçümü işlendi (toplam izlenme 4494, takipçi 3; değişiklik yok).",
+  "note": "Projeksiyon bileklik ve kolye 26.12'de kalıcı olarak kapatıldı. Önceki talep testi ve numune iptali korunuyor; yeni video veya yayın yok. Geçmiş ölçümler arşivde.",
   "runs": {
     "claude": "2026-12-25T08:42:00Z",
     "chatgpt": "2026-12-25T08:07:00Z"
@@ -59,24 +59,6 @@
     }
   ],
   "items": [
-    {
-      "no": 1,
-      "slug": "01-projeksiyon-bileklik",
-      "kind": "urun",
-      "title": "Fotoğraflı projeksiyon bileklik",
-      "summary": "İlk ürün. Talep testi 14.12'de durduruldu, numune denemesi iptal edildi; senden beklenen iş yok.",
-      "stage": "beklemede",
-      "next": "claude"
-    },
-    {
-      "no": 2,
-      "slug": "02-projeksiyon-kolye",
-      "kind": "urun",
-      "title": "Fotoğraflı projeksiyon kolye",
-      "summary": "İkinci ürün. Fiyat bilgisi bekleniyor; görseli bileklikten sonra hazırlanacak.",
-      "stage": "kurgu",
-      "next": "chatgpt"
-    },
     {
       "no": 3,
       "slug": "01-fotograf-tasta",
