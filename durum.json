@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "line": "satis",
-  "updated_at": "2026-12-26T08:42:28Z",
+  "updated_at": "2026-12-27T08:47:23Z",
   "name": "The Picked Few",
-  "note": "Projeksiyon bileklik (U01) ve kolye (U02) 26.12'de kapatıldı; yeni video ya da yayın yok, geçmiş kayıtlar arşivde. 25.12 akşam ölçümü işlendi (toplam izlenme 4494, takipçi 3; değişiklik yok).",
+  "note": "Projeksiyon bileklik (U01) ve kolye (U02) 26.12'de kapatıldı; yeni video ya da yayın yok, geçmiş kayıtlar arşivde. 26.12 akşamı takipçi sayısı okundu (3); toplam izlenme 25.12 akşamının ölçümüdür.",
   "runs": {
-    "claude": "2026-12-26T08:42:28Z",
-    "chatgpt": "2026-12-26T07:57:00Z"
+    "claude": "2026-12-27T08:47:23Z",
+    "chatgpt": "2026-12-27T07:57:00Z"
   },
   "phase": {
     "no": 1,
@@ -276,12 +276,12 @@
       "key": "takipci",
       "label": "Toplam takipçi (YouTube 3, Instagram 0, TikTok 0)",
       "value": 3,
-      "as_of": "2026-12-25T17:28:00Z"
+      "as_of": "2026-12-26T17:36:00Z"
     }
   ],
   "last_run": {
-    "at": "2026-12-26T08:42:28Z",
+    "at": "2026-12-27T08:47:23Z",
     "status": "completed",
-    "reason": "25.12 20.28 ölçümü işlendi; yeni mesaj, yayın ya da görev yok."
+    "reason": "26.12 20.36 takipçi ölçümü işlendi; yeni mesaj, yayın ya da görev yok."
   }
 }
